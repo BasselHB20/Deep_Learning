@@ -36,8 +36,8 @@ This repository implements an end-to-end deep learning pipeline in **TensorFlow/
 ## Model Building & Training
 - Built a **Keras Sequential MLP**:
   - `Input` → `Dense(128)` → `BatchNormalization` → `ReLU` → `Dropout(0.2)` → `Dense(4)` logits.
-  - Trained with `SparseCategoricalCrossentropy(from_logits=True)` over 40 epochs (validation loss drops from ~0.88 to ~0.68–0.70, and validation accuracy reaches ~73–74%).
-- Saved trained weights (`body_class.weights.h5`) and the fitted scaler (`scaler.joblib`) under `artifacts/` and verified reload parity.
+  - Trained with `SparseCategoricalCrossentropy(from_logits=True)` over 40 epochs (validation loss drops from ~0.88 to ~0.65–0.70, and validation accuracy reaches ~73–74%).
+- Saved trained weights (`body_class.weights.h5`) and the fitted scaler (`scaler.joblib`) under `Models/` and verified reload parity.
 
   ![Loss and Accuracy Curves](images/loss_acc_curves.png)
 
@@ -64,8 +64,4 @@ venv\Scripts\Activate
 Install any listed dependencies:
 ```bash
 pip install -r requirements.txt
-```
-Running the Assignment
-```bash
-python BodyPerformance.ipynb
 ```
